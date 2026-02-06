@@ -15,7 +15,7 @@ This is a full-stack web application for managing tasks. Users can register, log
 - HTML, CSS, JavaScript
 - Responsive Dashboard for task management
 - Dynamic interaction with backend APIs
-- http://127.0.0.1:5500/frontend/index.html(login page url)
+- http://127.0.0.1:5500/frontend/index.html (login page url)
 
 ## Backend
 - Node.js + Express.js
